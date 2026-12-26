@@ -1,23 +1,28 @@
 <!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#05070d" />
-    <!-- БОРТА БРАУЗЕРА УБИРАЕМ (юзер, 2026-11-08): в браузере — Fullscreen API
-         по тапу старта (lib/fullscreen.ts); с иконки «На экран Домой» — PWA
-         fullscreen + ландшафт (manifest.webmanifest) -->
-    <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <link rel="manifest" href="/manifest.webmanifest" />
-    <link rel="apple-touch-icon" href="/icon-192.png" />
-    <meta name="description" content="MATH — тренажёр устного счёта" />
-    <title>MATH — тренажёр устного счёта</title>
-    <script type="module" crossorigin src="/assets/index-COe8kbzA.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Db8yFkAL.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#000000" />
+  <title>MATH</title>
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body {
+      background: #000;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .name { font-size: 64px; font-weight: 700; letter-spacing: 0.04em; }
+    .note { font-size: 14px; opacity: 0.6; }
+  </style>
+</head>
+<body>
+  <div class="name">MATH</div>
+  <div class="note">тест раскатки · v2</div>
+</body>
 </html>
